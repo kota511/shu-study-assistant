@@ -6,7 +6,7 @@ A study assistant that answers only from your own material. Add PDFs, web pages 
 
 Built solo. Live at **<https://56-228-49-39.sslip.io>** (sign in with Google).
 
-VIDEO_URL
+https://github.com/user-attachments/assets/734ca23d-50bb-4a28-bad1-18e7809edf4f
 
 54-second demo with no sound. The AI answers are real; the waiting time is cut.
 
